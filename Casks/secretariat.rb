@@ -1,6 +1,6 @@
 cask "secretariat" do
-  version "1.33.0"
-  sha256 "6f7bbabc25c3031a98159b9fc81a55975b0d02826f89f2737ff0fcd38ab0b8dd"
+  version "1.34.0"
+  sha256 "5bcaef3c1bea858dcfedcfad39700b4b00b15abeff634a9cb8a1f779b79db55e"
 
   url "https://secretariat.moinsen.dev/Secretariat-#{version}.zip"
   name "Secretariat"
